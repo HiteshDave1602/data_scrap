@@ -1,0 +1,8 @@
+# After install run: playwright install
+
+playwright
+scrapegraphai
+pandas
+python-dotenv
+fake-useragent
+aiohttp
